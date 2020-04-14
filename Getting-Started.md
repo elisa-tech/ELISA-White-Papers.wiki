@@ -15,10 +15,13 @@ You can ensure that the packages are installed by
 * installing the packages manually
 * activating on-the-fly package installation from your LaTex editor, if it has that functionality
 
-# Create a local git repository on your machine
+# Create a local git repository on your machine.
+You cannot work anonymously on ELISA Tech white papers.
+You must obtain a GitHub identity
+
 You would need write permission to push changes from your working repository directly to the elisa-tech repository.
 Instead you should use the following procedure
-* Fork the elisa-tech repository to your GitHub site
-* Clone your fork to your machine
-* Push your changes to your fork
-* Create a pull request to the elisa-tech repository
+* Fork the elisa-tech repository to your GitHub site.  Refer to [About Forks - GitHub Help](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-forks?algolia-query=fork)
+* Clone your fork to your machine.  Set your GitHub user name and e-mail in your forked repository.  Refer to [Set up Git - GitHub Help](https://help.github.com/en/github/getting-started-with-github/set-up-git) for directions.
+* Push your changes to your fork.  Refer to the [Workflow page](https://github.com/elisa-tech/ELISA-White-Papers/wiki/Workflow).
+* Create a pull request to the elisa-tech repository. Refer to the [Workflow page](https://github.com/elisa-tech/ELISA-White-Papers/wiki/Workflow).
