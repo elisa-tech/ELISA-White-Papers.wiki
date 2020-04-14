@@ -12,8 +12,8 @@ To edit and compile Latex documents you need
 Refer to the document's .cls file(s) to find the required LaTex packages.
 You can ensure that the packages are installed by
 * using a complete LaTex installation, 
-* installing the packages manually
-* activating on-the-fly package installation from your LaTex editor, if it has that functionality
+* installing the packages manually or
+* activating on-the-fly package installation from your LaTex editor, if it has that functionality.
 
 # Create a local git repository on your machine.
 You cannot work anonymously on ELISA Tech white papers.
