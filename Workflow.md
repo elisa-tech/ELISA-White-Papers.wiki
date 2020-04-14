@@ -1,7 +1,7 @@
 This page describes the actions necessary to modify an existing document and to create a new document.
 
 # Prerequisites
-ELISA white papers are published under the Creative Commons public attribution license. For details, refer to [About The Licenses - Creative Commons](ps://creativecommons.org/licenses/).
+ELISA white papers are published under the Creative Commons public attribution license. For details, refer to [About The Licenses - Creative Commons](https://creativecommons.org/licenses/).
 Your must contribute your work according to this license.
 
 Your work must be signed by you
