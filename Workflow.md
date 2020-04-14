@@ -12,3 +12,6 @@ Your work must be signed by you
 * Commit changes at the atomic level - one commit per idea
 * When you're ready to push, merge your changes with the elisa-tech master repository.  Refer to [Syncing a fork - GitHub Help](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork?algolia-query=fork)
 * Create a pull request. Refer to [About pull requests - GitHub Help](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests?algolia-query=pull)
+
+# Creating A New Document
+tbd
