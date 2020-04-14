@@ -2,7 +2,7 @@
 To edit and compile Latex documents you need
 * A LaTex Distribution: 
    Miktex for Windows or
-   Texlive for Linux?
+   Texlive for Linux?  Some Linux distributions provide a "tex" software package.
 * A Latex Editor:
    TexStudio works very well. Any Latex editor is suitable
 * [A pdf viewer]:
