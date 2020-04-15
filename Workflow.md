@@ -3,7 +3,7 @@ This page describes the actions necessary to modify an existing document and to 
 ## Prerequisites
 ELISA white papers are published under the Creative Commons Attribution-ShareAlike 4.0 license (see [White Papers License](https://github.com/elisa-tech/ELISA-White-Papers/blob/master/LICENSE/CC-BY-SA-4.0.txt). 
 For details, refer to [About The Licenses - Creative Commons](https://creativecommons.org/licenses/).
-Your must contribute your work according to this license.
+You must contribute your work according to this license.
 
 Your work must be signed.
 
