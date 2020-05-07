@@ -1,4 +1,4 @@
-# Latex
+# LaTex
 ## Installation
 To edit and compile Latex documents you need
 * A LaTex Distribution: 
