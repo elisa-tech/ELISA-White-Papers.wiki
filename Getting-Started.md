@@ -26,7 +26,7 @@ Instead you should use the following procedure:
 Add information to the document to indicate that it is is a work in progress 
 (hint: give a contact person).
 * Issue a pull request to the [elisa-tech repository](https://github.com/elisa-tech/ELISA-White-Papers) to prevent collisions with future documents.
-* Give write permission to the document team for the _**document repository**_
+* Give write permission for the _**document repository**_ to the document team 
 and notify them of its location.
 ##  Create a Local Working Environment (Document Team)
 * Clone the _**document repository**_ to your machine.
