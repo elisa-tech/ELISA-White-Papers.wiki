@@ -1,13 +1,16 @@
 # LaTex
 ## Installation
-To edit and compile Latex documents you need
+To edit and compile LaTex documents you need
 * A LaTex Distribution: 
    Miktex for Windows or
-   Texlive for Linux?  Some Linux distributions provide a "tex" software package.
-* A Latex Editor:
+   Texlive for Linux  Some Linux distributions provide a "tex" software package.
+* A LaTex Editor:
    TexStudio works very well. Any Latex editor is suitable.
 * [A pdf viewer]:
-   Most Latex editors have a built-in pdfviewer. Otherwise SumatraPDF is a fantastic PDFviewer for writing Latex documents, due to its support of autoreloading and forward as well as backwards search between Latex code and generated pdf.
+    Most LaTex editors have a built-in pdfviewer. 
+Otherwise SumatraPDF is a fantastic PDFviewer for writing LaTex documents, 
+due to its support of autoreloading and forward 
+as well as backwards search between Latex code and generated pdf.
 ## Environment
 Refer to the document's .cls file(s) to find the required LaTex packages.
 You can ensure that the packages are installed by
