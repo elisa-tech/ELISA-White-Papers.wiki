@@ -17,3 +17,7 @@ When absolutely necessary, they can be converted to bit-map graphics.
 Their style should be based on the ELISA .css style sheet (Note: create this sometime) so their appearance can easily be kept in sync with the ELISA style.
 
 Inkscape is an excellent tool for working with svg graphics.
+## Signing
+tbd
+
+It's not clear whether each commit should be signed with a --signoff or whether the push should be signed as well.  In the latter case, the repo can be configured to reject unsigned pushes but it requires the authors to sign with pgp.
