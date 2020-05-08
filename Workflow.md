@@ -9,7 +9,7 @@ Your work must be signed.
 ## Contributing Work (Document Team)
 * Make changes to the document on your machine.
 Refer to the [Tips and Tricks](https://github.com/elisa-tech/ELISA-White-Papers/wiki/Tips-and-Tricks) 
-page for information on structuring your work.
+page for guidance on structuring your work.
 * When you're ready to push, merge your changes with the _**document repository**_.  Refer to 
     * [Syncing your branch - GitHub Help](https://help.github.com/en/desktop/contributing-to-projects/syncing-your-branch)
      * [Resolving a merge conflict using the command line - GitHub Help](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-using-the-command-line)
