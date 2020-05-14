@@ -10,6 +10,16 @@ Your work must be signed.
 * Make changes to the document on your machine.
 Refer to the [Tips and Tricks](https://github.com/elisa-tech/ELISA-White-Papers/wiki/Tips-and-Tricks) 
 page for guidance on structuring your work.
+* Commit your work periodically.  You must at least commit your work before you push it to the _**document repository**_.
+    * Use the command: `git commit --all --signoff`
+    * A text editor window will appear with a commit message template and a signoff message with your e-mail address.
+    Refer to [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+    for an explanation of the commit message structure and
+    recommendations about formulating your commit message.
+    * Git uses vi as its default editor. If you don't know how to to use vi or don't want to, refer to 
+     [Associating text editors with Git - Git Help](https://help.github.com/en/github/using-git/associating-text-editors-with-git) 
+     to change the default to your preferred editor.
+    * The commit is finished when you close the editor window.
 * When you're ready to push, merge your changes with the _**document repository**_.  Refer to 
     * [Syncing your branch - GitHub Help](https://help.github.com/en/desktop/contributing-to-projects/syncing-your-branch)
      * [Resolving a merge conflict using the command line - GitHub Help](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-using-the-command-line)
