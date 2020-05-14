@@ -45,6 +45,7 @@ The document team works with the _**document repository**_ that the Principal Au
   Git is a standard package in many Linux distributions.  Otherwise you can install git with the package manager.
   Windows users can install [Git for Windows](https://gitforwindows.org/).
 * Clone the _**document repository**_ to your machine.
+  Refer to [Cloning a repository from GitHub - GitHub Help](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github).
 * Set your GitHub user name and e-mail in your cloned repository.  Refer to [Set up Git - GitHub Help](https://help.github.com/en/github/getting-started-with-github/set-up-git) for directions.
 * Work on the clone.
 Refer to the [Workflow page](https://github.com/elisa-tech/ELISA-White-Papers/wiki/Workflow).
