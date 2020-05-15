@@ -8,7 +8,7 @@ To edit and compile LaTex documents you need
    [TexStudio](https://www.texstudio.org/) works very well. Any Latex editor is suitable.
 * [A pdf viewer]:
     Most LaTex editors have a built-in pdfviewer. 
-    Otherwise [SumatraPDF](https://www.sumatrapdfreader.org/free-pdf-reader.html)is a fantastic PDFviewer for writing LaTex documents, 
+    Otherwise [SumatraPDF](https://www.sumatrapdfreader.org/free-pdf-reader.html) is a fantastic PDFviewer for writing LaTex documents, 
     due to its support of autoreloading and forward 
     as well as backwards search between Latex code and generated pdf.
 ## Environment
@@ -44,6 +44,7 @@ The document team works with the _**document repository**_ that the Principal Au
   In corporate environments, the central IT department may have to install it for you.
   Git is a standard package in many Linux distributions.  Otherwise you can install git with the package manager.
   Windows users can install [Git for Windows](https://gitforwindows.org/).
+* For people prefering a graphical user interface, there are several GIT front ends available, for instance [TortoiseGit](https://tortoisegit.org/)
 * Clone the _**document repository**_ to your machine.
   Refer to [Cloning a repository from GitHub - GitHub Help](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github).
 * Set your GitHub user name and e-mail in your cloned repository.  Refer to [Set up Git - GitHub Help](https://help.github.com/en/github/getting-started-with-github/set-up-git) for directions.
