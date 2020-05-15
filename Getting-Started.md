@@ -35,8 +35,8 @@ Instead you should use the following procedure:
   to prevent collisions with future documents.
   Refer to the [Workflow page](https://github.com/elisa-tech/ELISA-White-Papers/wiki/Workflow) 
   for detailed instructions.
-* Give write permission for the _**document repository**_ to the document team 
-and notify them of its location.
+* Invite the document team to be collaborators, thus allowing them to push to the _**document repository**_.
+  Refer to [Persmission levels for a user account - GitHub Help](https://help.github.com/en/github/setting-up-and-managing-your-github-user-account/permission-levels-for-a-user-account-repository).
 ##  Create a Local Working Environment (Document Team)
 The document team works with the _**document repository**_ that the Principal Author has forked from the 
 [elisa-tech repository](https://github.com/elisa-tech/ELISA-White-Papers).
