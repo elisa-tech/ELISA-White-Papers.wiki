@@ -37,6 +37,7 @@ Instead you should use the following procedure:
   for detailed instructions.
 * Invite the document team to be collaborators, thus allowing them to push to the _**document repository**_.
   Refer to [Permission levels for a user account - GitHub Help](https://help.github.com/en/github/setting-up-and-managing-your-github-user-account/permission-levels-for-a-user-account-repository).
+* Activate the issue tracker in the repository options of your fork, to allow the contributors to create issues, otherwise all issues created get forwarded to the main white papers repository instead.
 ##  Create a Local Working Environment (Document Team)
 The document team works with the _**document repository**_ that the Principal Author has forked from the 
 [elisa-tech repository](https://github.com/elisa-tech/ELISA-White-Papers).
